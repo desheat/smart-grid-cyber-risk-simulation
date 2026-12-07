@@ -3,8 +3,7 @@
 When several cyber risks compete for attention, how do you decide which ones to review first? I built a Python notebook that compares 10 hypothetical scenarios across five smart-grid components using the same scoring method.
 
 [View the notebook and its saved outputs](./smart_grid_cyber_risk_model.ipynb)
-
-## How I scored the risks
+![Smart-grid cyber risk ranking under illustrative inputs](./risk%20ranking%20.png)## How I scored the risks
 
 I used pandas to build a risk register and calculate a score for each scenario:
 

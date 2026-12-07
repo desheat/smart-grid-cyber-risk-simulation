@@ -1,25 +1,21 @@
-# Smart Grid Cyber Risk Assessment and Simulation Model
+# Smart Grid Cyber Risk Assessment
 
-## Project Overview
-This project develops a cybersecurity risk assessment and simulation model for smart grid infrastructure. The goal is to analyze potential vulnerabilities in energy distribution systems and evaluate how cyber threats may impact grid reliability and operational resilience.
+When several cyber risks compete for attention, how do you decide which ones to review first? I built a Python notebook that compares 10 hypothetical scenarios across five smart-grid components using the same scoring method.
 
-## Objective
-The objective of this project is to design a structured analytical framework for identifying cybersecurity risks within smart grid environments and simulate potential attack scenarios that could disrupt energy infrastructure.
+[View the notebook and its saved outputs](./smart_grid_cyber_risk_model.ipynb)
 
-## Key Components
-- Cyber risk assessment framework
-- Smart grid infrastructure vulnerability analysis
-- Simulation modeling for potential cyber threat scenarios
-- Evaluation of system resilience and mitigation strategies
+## How I scored the risks
 
-## Tools & Technologies
-- Python
-- Data analysis methodologies
-- Cyber risk modeling concepts
-- Simulation frameworks
+I used pandas to build a risk register and calculate a score for each scenario:
 
-## Potential Applications
-- Energy infrastructure cybersecurity analysis
-- Smart grid resilience planning
-- Risk modeling for critical infrastructure
-- Cybersecurity policy and mitigation strategy development
+**Risk score = Likelihood × Operational impact × ESG impact**
+
+The inputs represent how likely a scenario is, how it could affect grid operations, and its potential environmental, social, and governance (ESG) impact. I sorted the scores and used Matplotlib to visualize the ranking.
+
+## What the ranking shows
+
+Under the illustrative ratings, control system tampering, network denial of service, and privilege escalation ranked highest. The ratings are entered directly in the notebook, so the ranking reflects the assumptions used in this example.
+
+## Run the notebook
+
+Open the notebook in Jupyter and run the cells from top to bottom using Python 3 with pandas and Matplotlib installed.
